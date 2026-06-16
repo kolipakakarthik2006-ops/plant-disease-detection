@@ -1,0 +1,38 @@
+Timestamp,Plant_Species,Diagnosis,Severity_Level,Region,Weather_Temp_C,Weather_Humidity_Pct
+2026-06-01T08:34:12,Tomato,Early Blight,Moderate,Zone A,24.5,78
+2026-06-01T09:12:45,Tomato,Healthy,Low,Zone B,25.1,65
+2026-06-01T11:45:33,Potato,Late Blight,High,Zone C,20.2,92
+2026-06-02T10:15:22,Corn,Common Rust,Moderate,Zone A,28.4,82
+2026-06-02T14:23:01,Apple,Apple Scab,Moderate,Zone D,22.1,70
+2026-06-03T08:11:44,Tomato,Early Blight,Moderate,Zone B,26.0,76
+2026-06-03T16:45:19,Potato,Late Blight,High,Zone C,19.8,95
+2026-06-04T09:33:02,Corn,Northern Corn Leaf Blight,High,Zone A,27.5,88
+2026-06-04T12:05:41,Apple,Healthy,Low,Zone E,21.0,60
+2026-06-05T15:19:30,Potato,Early Blight,Moderate,Zone C,22.4,80
+2026-06-05T17:42:12,Tomato,Healthy,Low,Zone F,24.8,66
+2026-06-06T08:29:00,Corn,Healthy,Low,Zone B,29.2,62
+2026-06-06T10:55:23,Apple,Apple Scab,Moderate,Zone D,21.5,74
+2026-06-07T14:12:09,Tomato,Late Blight,High,Zone A,23.1,89
+2026-06-07T16:30:55,Potato,Late Blight,High,Zone C,18.9,94
+2026-06-08T09:48:11,Corn,Common Rust,Moderate,Zone A,29.0,84
+2026-06-08T11:15:34,Apple,Cedar Apple Rust,Moderate,Zone F,23.5,77
+2026-06-09T08:02:51,Tomato,Early Blight,Moderate,Zone B,25.6,79
+2026-06-09T13:44:28,Corn,Northern Corn Leaf Blight,High,Zone A,28.1,86
+2026-06-10T10:19:04,Potato,Healthy,Low,Zone C,21.2,68
+2026-06-10T15:33:50,Apple,Apple Scab,Moderate,Zone D,22.8,71
+2026-06-11T09:12:12,Tomato,Early Blight,Moderate,Zone E,24.2,77
+2026-06-11T11:45:00,Potato,Late Blight,High,Zone C,19.5,91
+2026-06-12T14:22:19,Corn,Common Rust,Moderate,Zone B,29.5,81
+2026-06-12T16:50:33,Apple,Healthy,Low,Zone E,21.9,64
+2026-06-13T08:15:45,Tomato,Late Blight,High,Zone A,22.8,90
+2026-06-13T10:42:01,Potato,Early Blight,Moderate,Zone C,23.0,78
+2026-06-13T13:11:59,Corn,Healthy,Low,Zone F,28.9,65
+2026-06-14T09:22:30,Apple,Apple Scab,Moderate,Zone D,20.8,75
+2026-06-14T15:05:44,Tomato,Early Blight,Moderate,Zone B,26.4,82
+2026-06-15T11:18:21,Potato,Late Blight,High,Zone C,20.1,93
+2026-06-15T14:49:10,Corn,Northern Corn Leaf Blight,High,Zone A,27.8,87
+2026-06-15T16:12:55,Apple,Cedar Apple Rust,Moderate,Zone F,24.0,76
+2026-06-16T08:04:12,Tomato,Healthy,Low,Zone E,25.2,67
+2026-06-16T10:29:45,Potato,Late Blight,High,Zone C,19.2,95
+2026-06-16T13:45:22,Corn,Common Rust,Moderate,Zone B,30.1,80
+2026-06-16T15:10:01,Apple,Apple Scab,Moderate,Zone D,22.3,73
